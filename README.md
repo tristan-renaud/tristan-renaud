@@ -1,39 +1,12 @@
 ## tristan-renaud
 
-### CHARACTER PROFILE
+My name is Tristan. I design and build local AI systems at RBS Managed IT Services; from choosing the hardware it runs on, the engines and models we use for inference, to the applications and agents our users interact with daily.
 
-<img src="assets/head.gif" align="left" height="200" alt="Character animation">
+I love open-weight models, building and deploying MCP servers and skills for my team, and augmenting the business with private intelligence.
 
-**Name:** Tristan Renaud  
-**Class:** AI/Automation Infrastructure Engineer  
-**Work:** RBS Managed IT Services Inc.  
-**Origin:** Vancouver Island, Canada  
-**Status:** Active
-
----
-
-### DESCRIPTION
-
-<img src="assets/atm.gif" align="left" height="200" alt="Character animation">
-
-An infrastructure engineer operating out of Vancouver Island, Canada. Specializing in private artificial intelligence systems, Tristan designs and maintains infrastructure that keeps both humans and machines connected.
-
-A self-hosting enthusiast, terminal dweller, and compulsive tinkerer, he prefers understanding the machinery beneath the interface rather than simply using it.
-
-His current pursuits involve building autonomous agents, engineering local AI infrastructure, and eliminating repetitive work through automation.
-
----
-
-### LOADOUT
-
-<img src="assets/skin.gif" align="left" height="200" alt="Character animation">
-
-**Editor:** Neovim (LazyVim)
-
-**Terminal:** Ghostty
-
-**Multiplexer:** ~~tmux~~ Rex
-
-**Keyboard:** ZSA Voyager
-
-**Computer:** Mac Studio, DGX Spark
+My personal load-out is:
+- Mac Studio
+- DGX Spark
+- ZSA Voyager
+- Neovim
+- Rex
